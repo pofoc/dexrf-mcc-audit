@@ -1,0 +1,25 @@
+{
+  "capRub": 100,
+  "ratesBps": {
+    "5411": 300,
+    "5541": 500,
+    "5912": 200
+  },
+  "transactions": [
+    {
+      "mcc": "5411",
+      "amount": 1199,
+      "credited": 35
+    },
+    {
+      "mcc": "5541",
+      "amount": 1000,
+      "credited": 45
+    },
+    {
+      "mcc": "5912",
+      "amount": 1000,
+      "credited": 15
+    }
+  ]
+}
